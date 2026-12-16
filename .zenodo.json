@@ -1,0 +1,32 @@
+{
+  "title": "Zero-two and zero-three-halves laws for cosine functions, and Pisier's semigroup theorem on K-convexity",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "access_right": "open",
+  "license": "Apache-2.0",
+  "creators": [
+    {
+      "name": "Serikov, Dmitry"
+    }
+  ],
+  "keywords": [
+    "cosine function",
+    "d'Alembert functional equation",
+    "zero-two law",
+    "Chebyshev polynomials",
+    "Banach algebra",
+    "cosine operator function",
+    "bounded generator",
+    "Walsh functions",
+    "noise semigroup",
+    "B-convexity",
+    "K-convexity",
+    "sectorial operator",
+    "holomorphic semigroup",
+    "resolvent estimate",
+    "complexification",
+    "Lean 4",
+    "Mathlib"
+  ],
+  "description": "Paper and Lean 4 formalisation. For cosine functions with values in an arbitrary real normed algebra, with no continuity, measurability, or completeness assumption, the upper limit of the norm of C(t) minus the unit as t tends to 0 from the right being smaller than 2 is equivalent to norm convergence to the unit; when the algebra is complete, the cosine series holds with a unique element whose associated operator generator is bounded. The constant 2 cannot be included: a strongly continuous diagonal example on a Hilbert space attains the value 2. For the discrete law about Chebyshev values of a single element the sharp constant is 3/2, attained at minus one half. The second part proves Pisier's theorem in full: B-convexity and K-convexity coincide for every normed space over R or C (with no completeness assumption), with explicit constants throughout. The hard direction follows Pisier's semigroup route on the uniform completion, through a dimension-free resolvent estimate on the open right half-plane, a sector bound obtained from a Bromwich representation on a vertical line and an imaginary-time Taylor series, isolation of the first Walsh level by a finite average over roots of unity, rotational complexification transferring the quadratic sign-average inequality without loss, and isometric pullback from the completion back to the space. No novelty is claimed for the mathematics of the main theorems; the contribution is the self-contained formal verification and explicit end-to-end constants. An axiom audit (AxiomAudit.lean, 347 declarations) checks that every public declaration depends at most on propext, Classical.choice and Quot.sound, with no sorry and no native_decide."
+}
